@@ -199,7 +199,7 @@ var nativeToolchains = map[string]nativeToolchain{
 	// Render does within a day (w4/719). It rewrites this entry, so keep its
 	// shape: one line, the default, tagged golang:<line>-bookworm.
 	"go": {label: "Go", defaultLine: "1.27", lines: []nativeLine{
-		{line: "1.27", image: "golang:1.27-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34"},
+		{line: "1.27", image: "golang:1.27-bookworm@sha256:212caa0955b2db5b780b8f9789f1e21ebccfea7aa27ef7b532072b6d82afacb8"},
 	}},
 	// Any other Node release installs from its own official image, as Render
 	// installs whatever node-version-alias resolves (w8/398, w8/401).
